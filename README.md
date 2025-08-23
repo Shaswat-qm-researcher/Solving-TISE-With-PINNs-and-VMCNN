@@ -102,8 +102,10 @@ In quantum mechanics, a valid wavefunction $\Psi(x)$ must satisfy two essential 
 - Square Integrability – $\Psi(x)$ must vanish at infinity and be well-behaved over the entire domain.
 
 - Normalization Condition – The total probability of finding a particle in space must equal unity:
-$ \int∣\Psi(x)∣^2 dx=1$
 
+```math
+\int∣\Psi(x)∣^2 dx=1$
+```
 
 The wavefunction is approximated using:
 
