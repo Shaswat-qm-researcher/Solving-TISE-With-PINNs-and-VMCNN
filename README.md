@@ -1,9 +1,9 @@
 # Solving-TISE-With-PINNs-and-VMCNN
+![Figure](https://raw.githubusercontent.com/Shaswat-qm-researcher/Solving-TISE-With-PINNs-and-VMCNN/refs/heads/main/VMCNN%20framework.jpg)
+
 This code allows the user to solve the Schrodinger equation with the help of deep learning for classical potentials. It is an efficient and faster way for solving the Schrodinger equation, which can be extended to understand multidimensional potentials or many-body physics. This repository implements a TensorFlow-based **Physics-Informed Neural Network (PINN)** (or Variational Monte Carlo Neural Network, VMCNN) to approximate the **ground-state wavefunction** and **energy eigenvalues** of quantum systems governed by the **time-independent Schrödinger equation**.
 
 The model is trained by minimizing the energy expectation value subject to normalization, ensuring the learned wavefunction satisfies physical constraints.
-
-![Figure](https://raw.githubusercontent.com/Shaswat-qm-researcher/Solving-TISE-With-PINNs-and-VMCNN/refs/heads/main/VMCNN%20framework.jpg)
 
 **Note**: This implementation uses SI units throughout. All energies are in Joules, lengths in meters, and masses in kilograms as specified by the physical constants.
 
