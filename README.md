@@ -225,25 +225,17 @@ The **variational principle** guarantees that the ground state energy $E_0$ is t
 
 ### Proof Sketch:
 
-1. Let $\{\phi_n\}$ be the complete set of eigenfunctions of $\hat{H}$ with eigenvalues $E_n$ such that:
-   $$
-   \hat{H}\phi_n = E_n \phi_n, \quad E_0 < E_1 < E_2 < \cdots
-   $$
+1. Let $\phi_n$ be the complete set of eigenfunctions of $\hat{H}$ with eigenvalues $E_n$ such that:
+   $$ \hat{H}\phi_n = E_n \phi_n, \quad E_0 < E_1 < E_2 < \cdots $$
 
 2. Expand any normalized trial wavefunction $\Psi(x)$ as:
-   $$
-   \Psi = \sum_{n=0}^\infty c_n \phi_n, \quad \sum |c_n|^2 = 1
-   $$
+   $$ \Psi = \sum_{n=0}^\infty c_n \phi_n, \quad \sum |c_n|^2 = 1 $$
 
 3. The expectation value of energy is:
-   $$
-   E[\Psi] = \langle \Psi | \hat{H} | \Psi \rangle = \sum |c_n|^2 E_n
-   $$
+   $$ E[\Psi] = \langle \Psi | \hat{H} | \Psi \rangle = \sum |c_n|^2 E_n $$
 
 4. Since $E_0 \leq E_n$ for all $n$:
-   $$
-   E[\Psi] \geq E_0
-   $$
+   $$ E[\Psi] \geq E_0 $$
 
 Equality holds **only if** $\Psi$ is the ground state $\phi_0$.  
 Thus, **minimizing $E[\Psi]$ guarantees convergence to the ground state.**
