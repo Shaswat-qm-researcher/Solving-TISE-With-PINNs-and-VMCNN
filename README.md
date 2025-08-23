@@ -259,7 +259,7 @@ where $H_n(x)$ are the Hermite polynomials.
 To compare learned and analytical solutions:
 
 ```math
-\text{Overlap} = \left|\int_{-\infty}^{\infty} \psi_{\text{learn}}^*(x) \psi_{\text{ana}}(x) dx\right|
+\text{Overlap} = \left| \psi_{\text{learn}}^*(x) \psi_{\text{ana}}(x) dx\right|
 ```
 
 ## 4. Energy Functional Minimization
