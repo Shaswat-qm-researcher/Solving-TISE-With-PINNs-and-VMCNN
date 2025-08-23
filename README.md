@@ -229,7 +229,7 @@ The **variational principle** guarantees that the ground state energy $E_0$ is t
 
 ```math
 \hat{H}\phi_n = E_n \phi_n, \quad E_0 < E_1 < E_2 < \cdots
-
+```
 
 2. Expand any normalized trial wavefunction $\Psi(x)$ as:
    $$ \Psi = \sum_{n=0}^\infty c_n \phi_n, \quad \sum |c_n|^2 = 1 $$
