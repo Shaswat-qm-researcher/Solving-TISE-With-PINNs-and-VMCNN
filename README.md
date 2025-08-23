@@ -104,7 +104,7 @@ In quantum mechanics, a valid wavefunction $\Psi(x)$ must satisfy two essential 
 - Normalization Condition – The total probability of finding a particle in space must equal unity:
 
 ```math
-\int∣\Psi(x)∣^2 dx=1$
+\int∣\Psi(x)∣^2 dx=1
 ```
 
 The wavefunction is approximated using:
