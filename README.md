@@ -405,10 +405,13 @@ If you use this code, please cite it. GitHub's **"Cite this repository"** button
 ## References
 
 1. I. E. Lagaris, A. Likas and D. I. Fotiadis, "Artificial neural network methods in quantum mechanics", *Computer Physics Communications* **104**, 1–14 (1997).
-2. G. Carleo and M. Troyer, "Solving the quantum many-body problem with artificial neural networks", *Science* **355**, 602–606 (2017).
-3. M. Raissi, P. Perdikaris and G. E. Karniadakis, "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations", *Journal of Computational Physics* **378**, 686–707 (2019).
-4. J. Hermann, Z. Schätzle and F. Noé, "Deep-neural-network solution of the electronic Schrödinger equation", *Nature Chemistry* **12**, 891–897 (2020).
-5. D. J. Griffiths and D. F. Schroeter, *Introduction to Quantum Mechanics*, 3rd ed., Cambridge University Press (2018) — variational principle and the harmonic oscillator.
+2. H. Cartarius, D. Haag, D. Dast and G. Wunner, "Nonlinear Schrödinger equation for a $\mathcal{PT}$-symmetric delta-function double well", *Journal of Physics A: Mathematical and Theoretical* **45**, 444008 (2012). [doi:10.1088/1751-8113/45/44/444008](https://doi.org/10.1088/1751-8113/45/44/444008)
+3. G. Carleo and M. Troyer, "Solving the quantum many-body problem with artificial neural networks", *Science* **355**, 602–606 (2017).
+4. M. Raissi, "Deep hidden physics models: Deep learning of nonlinear partial differential equations", *Journal of Machine Learning Research* **19**(25), 1–24 (2018). [jmlr.org/papers/v19/18-046](https://www.jmlr.org/papers/v19/18-046.html)
+5. M. Raissi, P. Perdikaris and G. E. Karniadakis, "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations", *Journal of Computational Physics* **378**, 686–707 (2019).
+6. J. Hermann, Z. Schätzle and F. Noé, "Deep-neural-network solution of the electronic Schrödinger equation", *Nature Chemistry* **12**, 891–897 (2020).
+7. J.-C. Pu, J. Li and Y. Chen, "Soliton, breather, and rogue wave solutions for solving the nonlinear Schrödinger equation using a deep learning method with physical constraints", *Chinese Physics B* **30**, 060202 (2021). [doi:10.1088/1674-1056/abd7e3](https://doi.org/10.1088/1674-1056/abd7e3)
+8. D. J. Griffiths and D. F. Schroeter, *Introduction to Quantum Mechanics*, 3rd ed., Cambridge University Press (2018) — variational principle and the harmonic oscillator.
 
 ---
 
