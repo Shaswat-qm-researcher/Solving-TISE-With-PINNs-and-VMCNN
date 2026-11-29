@@ -3,8 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![TensorFlow 2.21](https://img.shields.io/badge/TensorFlow-2.21-orange.svg)](https://www.tensorflow.org/)
-<!-- DOI badge: after the first Zenodo release, replace this comment with the badge Zenodo shows for the record, e.g.
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24660696.svg)](https://doi.org/10.5281/zenodo.24660696)
 
 ![Schematic of the PINN / VMCNN framework](figures/VMCNN_framework.jpg)
 
@@ -388,7 +387,7 @@ The finite-difference benchmark and all plots then work without further changes.
 
 ## Citation
 
-If you use this code, please cite it. GitHub's **"Cite this repository"** button (from [`CITATION.cff`](CITATION.cff)) gives APA and BibTeX entries, and the archived version has a DOI on Zenodo.
+If you use this code, please cite it. GitHub's **"Cite this repository"** button (from [`CITATION.cff`](CITATION.cff)) gives APA and BibTeX entries, and the code is archived on Zenodo with the DOI [10.5281/zenodo.24660696](https://doi.org/10.5281/zenodo.24660696) (this DOI always resolves to the latest version).
 
 ```bibtex
 @software{pathak_tise_vmcnn,
@@ -396,7 +395,8 @@ If you use this code, please cite it. GitHub's **"Cite this repository"** button
   title   = {Variational Neural-Network Solver for the 1D Schrödinger Equation (PINN / VMCNN)},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/Shaswat-qm-researcher/Solving-TISE-With-PINNs-and-VMCNN}
+  doi     = {10.5281/zenodo.24660696},
+  url     = {https://doi.org/10.5281/zenodo.24660696}
 }
 ```
 
