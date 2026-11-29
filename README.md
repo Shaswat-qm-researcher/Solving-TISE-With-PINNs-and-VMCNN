@@ -36,17 +36,17 @@ The results below are from `tise_variational_nn.py` with default settings (seed 
 
 | Potential | Parameters | $E_{\rm NN}$ | Reference $E_0$ | Rel. error | Overlap | $P(x<0)$ NN / reference | Epochs |
 |---|---|---|---|---|---|---|---|
-| Harmonic oscillator | n/a | 0.500066 | 0.5 (analytical) | 0.013 % | 0.99998 | n/a | 1076 |
-| Symmetric double well | $a=0.5,\ b=2.25$ | −1.237727 | −1.239742 (FD) | 0.162 % | 0.99908 | 0.539 / 0.500 | 3000 |
-| Asymmetric double well | $a=0.5,\ b=1.5,\ c=0.05,\ d=0$ | 1.268811 | 1.267077 (FD) | 0.137 % | 0.99875 | 0.861 / 0.826 | 2701 |
+| Harmonic oscillator | n/a | 0.500143 | 0.5 (analytical) | 0.029 % | 0.99995 | n/a | 1076 |
+| Symmetric double well | $a=0.5,\ b=2.25$ | −1.238239 | −1.239742 (FD) | 0.121 % | 0.99981 | 0.507 / 0.500 | 2201 |
+| Asymmetric double well | $a=0.5,\ b=1.5,\ c=0.05,\ d=0$ | 1.268463 | 1.267077 (FD) | 0.109 % | 0.99988 | 0.821 / 0.826 | 1701 |
 
-In SI units, the harmonic-oscillator energy is $E_{\rm NN} = 5.2736\times10^{-20}$ J, against the exact $\hbar\omega/2 = 5.2729\times10^{-20}$ J for an electron with $\omega = 10^{15}$ rad/s.
+In SI units, the harmonic-oscillator energy is $E_{\rm NN} = 5.2744\times10^{-20}$ J, against the exact $\hbar\omega/2 = 5.2729\times10^{-20}$ J for an electron with $\omega = 10^{15}$ rad/s.
 
 The finite-difference reference also gives the gap to the first excited state: the tunnel splitting $E_1-E_0 = 0.141316\,\hbar\omega$ for the symmetric double well and $E_1-E_0 = 0.189563\,\hbar\omega$ for the asymmetric double well.
 
-The asymmetric double well shows tunnelling: in the reference ground state about 17 % of the probability sits in the shallower right-hand well (14 % in the network solution), a quantum effect that a classical particle at the potential minimum would not show.
+The asymmetric double well shows tunnelling: in the reference ground state about 17 % of the probability sits in the shallower right-hand well (18 % in the network solution), a quantum effect that a classical particle at the potential minimum would not show.
 
-**Reproducibility.** TensorFlow's CPU kernels are not bit-wise deterministic by default, so rerunning the same command on the same machine gives slightly different numbers. A rerun of all three potentials with the same software gave relative errors of 0.027 %, 0.155 % and 0.167 % and overlaps of 0.99995, 0.99943 and 0.99965, i.e. the same accuracy, but not identical digits. The logs in `results/` are the reference runs for this release.
+**Reproducibility.** The script seeds Python, NumPy, TensorFlow and the Keras weight initialisers (`tf.keras.utils.set_random_seed`) and enables TensorFlow op determinism, so rerunning a command with the same software gives bit-identical results. Rerunning the three commands in [Usage](#usage) with Python 3.12.12 and TensorFlow 2.21.0 reproduces the logs in `results/` exactly, apart from the date, folder and training time. Other TensorFlow versions or CPUs can give slightly different digits at the same accuracy.
 
 ### Figures
 
@@ -300,7 +300,7 @@ In a Jupyter notebook, paste the script into a cell and run it (it prompts for t
 | `--savename` | potential name | prefix for figure files |
 | `--seed` | 0 | random seed |
 
-Each run takes about 30 to 60 seconds on a laptop CPU.
+Each run takes about 30 to 60 seconds on a laptop CPU. With the same seed and software, a rerun gives bit-identical results.
 
 ### Output
 
@@ -365,8 +365,8 @@ The finite-difference benchmark and all plots then work without further changes.
 - **Ground state only.** Excited states would need, for example, an orthogonality penalty or deflation.
 - **One dimension.** Here the finite-difference reference is cheap and exact. The real interest of neural representations lies in higher dimensions and many-body problems, where no grid method is feasible.
 - **Uniform sampling.** This becomes inefficient when $\psi$ is concentrated in a small region. Importance sampling from $|\psi|^2$ is the natural extension.
-- **Tunnelling accuracy.** For high barriers, the tunnel splitting becomes exponentially small and the weights of the two wells become very sensitive to small energy errors. In the reference runs above, the symmetric double well gives $P(x<0) = 0.539$ instead of the exact 0.5 at a 0.16 % energy error, and the asymmetric well gives 0.861 instead of 0.826 at a 0.14 % energy error. Always compare with the finite-difference reference.
-- **Run-to-run variation.** Results are not bit-wise reproducible on CPU (see [Verified results](#verified-results)).
+- **Tunnelling accuracy.** For high barriers, the tunnel splitting becomes exponentially small and the weights of the two wells become very sensitive to small energy errors. In the reference runs above the well weights agree with the reference to within 0.01 ($P(x<0) = 0.507$ vs 0.500, and 0.821 vs 0.826), but in earlier runs with different initial weights the symmetric double well gave $P(x<0)$ as far off as 0.54 at a similar 0.16 % energy error. Always compare with the finite-difference reference.
+- **Seed dependence.** Results are bit-identical for a given seed and software version but differ slightly between seeds; rerunning with a few values of `--seed` shows how robust a result is.
 
 ---
 
@@ -382,7 +382,7 @@ The finite-difference benchmark and all plots then work without further changes.
 
 ## Version history
 
-- **v1.0.0** — Rewritten solver (`tise_variational_nn.py`): dimensionless units, learnable Gaussian envelope, finite-difference and analytical benchmarks, run logs, publication-quality figures, and reference results for all three potentials. Replaces the earlier Jupyter notebook (which worked in SI units in single precision); the notebook remains available in the Git history.
+- **v1.0.0** — Rewritten solver (`tise_variational_nn.py`): dimensionless units, learnable Gaussian envelope, finite-difference and analytical benchmarks, run logs, publication-quality figures, full seeding with deterministic TensorFlow ops, and reproducible reference results for all three potentials. Replaces the earlier Jupyter notebook (which worked in SI units in single precision); the notebook remains available in the Git history.
 
 ---
 

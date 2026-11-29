@@ -120,8 +120,11 @@ savename = args.savename or (input("Enter the name to save the graphs (no extens
                              if args.potential is None else potential_type)
 savename = savename or potential_type
 
-tf.random.set_seed(args.seed)
-np.random.seed(args.seed)
+# Reproducibility: set_random_seed seeds Python, NumPy, TensorFlow and the Keras weight
+# initialisers (tf.random.set_seed alone does not reach Keras 3 initialisers), and op
+# determinism makes TensorFlow kernels give bit-identical results on rerun.
+tf.keras.utils.set_random_seed(args.seed)
+tf.config.experimental.enable_op_determinism()
 
 
 ##########################################################################
