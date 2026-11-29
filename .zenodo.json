@@ -1,0 +1,32 @@
+{
+  "title": "Variational Neural-Network Solver for the 1D Schrödinger Equation (PINN / VMCNN)",
+  "upload_type": "software",
+  "description": "<p>A TensorFlow implementation of a physics-informed variational neural network that finds the ground-state wavefunction and energy of the one-dimensional time-independent Schrödinger equation by minimising the Rayleigh quotient, estimated by Monte Carlo integration.</p><p>Every run is benchmarked against a finite-difference diagonalisation of the same Hamiltonian and, for the harmonic oscillator, the analytical solution. Supported potentials: harmonic oscillator, symmetric double well and asymmetric double well (tunnelling). The archive includes the solver, run logs and figures for all three potentials.</p>",
+  "creators": [
+    {
+      "name": "Pathak, Shaswat",
+      "affiliation": "Indian Institute of Technology Kanpur",
+      "orcid": "0009-0003-9455-277X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Schrödinger equation",
+    "physics-informed neural networks",
+    "PINN",
+    "variational principle",
+    "variational Monte Carlo",
+    "quantum mechanics",
+    "double-well potential",
+    "quantum tunnelling",
+    "TensorFlow"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Shaswat-qm-researcher/Solving-TISE-With-PINNs-and-VMCNN",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Tested with Python 3.12.12, TensorFlow 2.21.0, NumPy 2.x on Windows (CPU).
+# NumPy >= 2.0 is required (the script uses numpy.trapezoid); TensorFlow >= 2.18 is the first release that supports NumPy 2.
+tensorflow>=2.18
+numpy>=2.0
+matplotlib>=3.7

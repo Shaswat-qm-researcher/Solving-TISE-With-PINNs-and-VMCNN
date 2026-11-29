@@ -1,0 +1,141 @@
+==========================================================================
+Variational neural-network solver for the 1D TISE: run log
+==========================================================================
+Date and time       : 2026-11-29 23:48:56
+Python / TensorFlow : 3.12.12 / 2.21.0  (Windows)
+Potential           : asymmetric_double_well
+Parameters          : a = 0.5, b = 1.5, c = 0.05, d = 0.0
+Domain              : x in [-6, 6] (units of x0)
+Training            : max 3000 epochs, 4096 Monte Carlo points per epoch, seed 0
+Results folder      : C:\Users\SVI\PINN_ASDD
+File prefix         : asymmetric_double_well
+==========================================================================
+
+Epoch     1/3000  E_MC = 2.681199  E_grid = 3.214467  alpha = 0.2504  [hbar*omega]
+Epoch    26/3000  E_MC = 2.008218  E_grid = 2.025659  alpha = 0.2602  [hbar*omega]
+Epoch    51/3000  E_MC = 1.723126  E_grid = 1.736049  alpha = 0.2626  [hbar*omega]
+Epoch    76/3000  E_MC = 1.570555  E_grid = 1.556658  alpha = 0.2644  [hbar*omega]
+Epoch   101/3000  E_MC = 1.499028  E_grid = 1.523515  alpha = 0.2660  [hbar*omega]
+Epoch   126/3000  E_MC = 1.515161  E_grid = 1.501757  alpha = 0.2672  [hbar*omega]
+Epoch   151/3000  E_MC = 1.491621  E_grid = 1.466857  alpha = 0.2681  [hbar*omega]
+Epoch   176/3000  E_MC = 1.444787  E_grid = 1.429216  alpha = 0.2686  [hbar*omega]
+Epoch   201/3000  E_MC = 1.415349  E_grid = 1.415196  alpha = 0.2687  [hbar*omega]
+Epoch   226/3000  E_MC = 1.411919  E_grid = 1.405571  alpha = 0.2686  [hbar*omega]
+Epoch   251/3000  E_MC = 1.400955  E_grid = 1.402030  alpha = 0.2686  [hbar*omega]
+Epoch   276/3000  E_MC = 1.402834  E_grid = 1.397805  alpha = 0.2685  [hbar*omega]
+Epoch   301/3000  E_MC = 1.393747  E_grid = 1.399933  alpha = 0.2686  [hbar*omega]
+Epoch   326/3000  E_MC = 1.378214  E_grid = 1.389693  alpha = 0.2686  [hbar*omega]
+Epoch   351/3000  E_MC = 1.379604  E_grid = 1.388213  alpha = 0.2686  [hbar*omega]
+Epoch   376/3000  E_MC = 1.377223  E_grid = 1.379806  alpha = 0.2687  [hbar*omega]
+Epoch   401/3000  E_MC = 1.371649  E_grid = 1.373794  alpha = 0.2686  [hbar*omega]
+Epoch   426/3000  E_MC = 1.364125  E_grid = 1.361836  alpha = 0.2686  [hbar*omega]
+Epoch   451/3000  E_MC = 1.362106  E_grid = 1.349820  alpha = 0.2685  [hbar*omega]
+Epoch   476/3000  E_MC = 1.342595  E_grid = 1.333530  alpha = 0.2684  [hbar*omega]
+Epoch   501/3000  E_MC = 1.318373  E_grid = 1.321696  alpha = 0.2683  [hbar*omega]
+Epoch   526/3000  E_MC = 1.322532  E_grid = 1.308695  alpha = 0.2682  [hbar*omega]
+Epoch   551/3000  E_MC = 1.286159  E_grid = 1.299608  alpha = 0.2680  [hbar*omega]
+Epoch   576/3000  E_MC = 1.274035  E_grid = 1.293073  alpha = 0.2679  [hbar*omega]
+Epoch   601/3000  E_MC = 1.289197  E_grid = 1.287167  alpha = 0.2680  [hbar*omega]
+Epoch   626/3000  E_MC = 1.266860  E_grid = 1.288673  alpha = 0.2681  [hbar*omega]
+Epoch   651/3000  E_MC = 1.281319  E_grid = 1.286041  alpha = 0.2682  [hbar*omega]
+Epoch   676/3000  E_MC = 1.293789  E_grid = 1.281067  alpha = 0.2684  [hbar*omega]
+Epoch   701/3000  E_MC = 1.286244  E_grid = 1.279228  alpha = 0.2686  [hbar*omega]
+Epoch   726/3000  E_MC = 1.275314  E_grid = 1.277788  alpha = 0.2688  [hbar*omega]
+Epoch   751/3000  E_MC = 1.283203  E_grid = 1.277522  alpha = 0.2689  [hbar*omega]
+Epoch   776/3000  E_MC = 1.268840  E_grid = 1.273823  alpha = 0.2691  [hbar*omega]
+Epoch   801/3000  E_MC = 1.262546  E_grid = 1.273594  alpha = 0.2691  [hbar*omega]
+Epoch   826/3000  E_MC = 1.273274  E_grid = 1.272973  alpha = 0.2693  [hbar*omega]
+Epoch   851/3000  E_MC = 1.274606  E_grid = 1.272308  alpha = 0.2694  [hbar*omega]
+Epoch   876/3000  E_MC = 1.270537  E_grid = 1.271792  alpha = 0.2695  [hbar*omega]
+Epoch   901/3000  E_MC = 1.274641  E_grid = 1.270921  alpha = 0.2695  [hbar*omega]
+Epoch   926/3000  E_MC = 1.268921  E_grid = 1.269427  alpha = 0.2697  [hbar*omega]
+Epoch   951/3000  E_MC = 1.271264  E_grid = 1.269951  alpha = 0.2697  [hbar*omega]
+Epoch   976/3000  E_MC = 1.270656  E_grid = 1.270253  alpha = 0.2698  [hbar*omega]
+Epoch  1001/3000  E_MC = 1.264558  E_grid = 1.269412  alpha = 0.2698  [hbar*omega]
+Epoch  1026/3000  E_MC = 1.263107  E_grid = 1.272012  alpha = 0.2700  [hbar*omega]
+Epoch  1051/3000  E_MC = 1.261015  E_grid = 1.272251  alpha = 0.2700  [hbar*omega]
+Epoch  1076/3000  E_MC = 1.263608  E_grid = 1.268899  alpha = 0.2701  [hbar*omega]
+Epoch  1101/3000  E_MC = 1.271736  E_grid = 1.269763  alpha = 0.2701  [hbar*omega]
+Epoch  1126/3000  E_MC = 1.262099  E_grid = 1.269709  alpha = 0.2701  [hbar*omega]
+Epoch  1151/3000  E_MC = 1.264341  E_grid = 1.268936  alpha = 0.2701  [hbar*omega]
+Epoch  1176/3000  E_MC = 1.265482  E_grid = 1.269147  alpha = 0.2702  [hbar*omega]
+Epoch  1201/3000  E_MC = 1.270255  E_grid = 1.270247  alpha = 0.2702  [hbar*omega]
+Epoch  1226/3000  E_MC = 1.268892  E_grid = 1.270732  alpha = 0.2702  [hbar*omega]
+Epoch  1251/3000  E_MC = 1.271983  E_grid = 1.270574  alpha = 0.2703  [hbar*omega]
+Epoch  1276/3000  E_MC = 1.267356  E_grid = 1.270600  alpha = 0.2705  [hbar*omega]
+Epoch  1301/3000  E_MC = 1.268218  E_grid = 1.268565  alpha = 0.2705  [hbar*omega]
+Epoch  1326/3000  E_MC = 1.273339  E_grid = 1.269939  alpha = 0.2705  [hbar*omega]
+Epoch  1351/3000  E_MC = 1.271236  E_grid = 1.268439  alpha = 0.2705  [hbar*omega]
+Epoch  1376/3000  E_MC = 1.271481  E_grid = 1.268738  alpha = 0.2706  [hbar*omega]
+Epoch  1401/3000  E_MC = 1.267319  E_grid = 1.269018  alpha = 0.2706  [hbar*omega]
+Epoch  1426/3000  E_MC = 1.267980  E_grid = 1.269312  alpha = 0.2707  [hbar*omega]
+Epoch  1451/3000  E_MC = 1.264406  E_grid = 1.270977  alpha = 0.2707  [hbar*omega]
+Epoch  1476/3000  E_MC = 1.271143  E_grid = 1.268227  alpha = 0.2707  [hbar*omega]
+Epoch  1501/3000  E_MC = 1.272233  E_grid = 1.269886  alpha = 0.2708  [hbar*omega]
+Epoch  1526/3000  E_MC = 1.273189  E_grid = 1.268156  alpha = 0.2709  [hbar*omega]
+Epoch  1551/3000  E_MC = 1.268561  E_grid = 1.269638  alpha = 0.2709  [hbar*omega]
+Epoch  1576/3000  E_MC = 1.271756  E_grid = 1.268005  alpha = 0.2709  [hbar*omega]
+Epoch  1601/3000  E_MC = 1.271029  E_grid = 1.268253  alpha = 0.2709  [hbar*omega]
+Epoch  1626/3000  E_MC = 1.268174  E_grid = 1.268269  alpha = 0.2710  [hbar*omega]
+Epoch  1651/3000  E_MC = 1.269359  E_grid = 1.267689  alpha = 0.2710  [hbar*omega]
+Epoch  1676/3000  E_MC = 1.271599  E_grid = 1.269019  alpha = 0.2710  [hbar*omega]
+Epoch  1701/3000  E_MC = 1.265826  E_grid = 1.268317  alpha = 0.2709  [hbar*omega]
+Epoch  1726/3000  E_MC = 1.269334  E_grid = 1.268221  alpha = 0.2710  [hbar*omega]
+Epoch  1751/3000  E_MC = 1.273467  E_grid = 1.269801  alpha = 0.2712  [hbar*omega]
+Epoch  1776/3000  E_MC = 1.286693  E_grid = 1.269397  alpha = 0.2712  [hbar*omega]
+Epoch  1801/3000  E_MC = 1.268546  E_grid = 1.268507  alpha = 0.2713  [hbar*omega]
+Epoch  1826/3000  E_MC = 1.267989  E_grid = 1.268555  alpha = 0.2713  [hbar*omega]
+Epoch  1851/3000  E_MC = 1.269491  E_grid = 1.267883  alpha = 0.2712  [hbar*omega]
+Epoch  1876/3000  E_MC = 1.272851  E_grid = 1.269762  alpha = 0.2712  [hbar*omega]
+Epoch  1901/3000  E_MC = 1.265314  E_grid = 1.268003  alpha = 0.2713  [hbar*omega]
+Epoch  1926/3000  E_MC = 1.272655  E_grid = 1.268382  alpha = 0.2714  [hbar*omega]
+Epoch  1951/3000  E_MC = 1.268974  E_grid = 1.268531  alpha = 0.2714  [hbar*omega]
+Epoch  1976/3000  E_MC = 1.270027  E_grid = 1.267618  alpha = 0.2714  [hbar*omega]
+Epoch  2001/3000  E_MC = 1.270992  E_grid = 1.268388  alpha = 0.2715  [hbar*omega]
+Epoch  2026/3000  E_MC = 1.268786  E_grid = 1.267945  alpha = 0.2715  [hbar*omega]
+Epoch  2051/3000  E_MC = 1.266728  E_grid = 1.268950  alpha = 0.2715  [hbar*omega]
+Epoch  2076/3000  E_MC = 1.270429  E_grid = 1.268447  alpha = 0.2715  [hbar*omega]
+Epoch  2101/3000  E_MC = 1.273893  E_grid = 1.268531  alpha = 0.2715  [hbar*omega]
+Epoch  2126/3000  E_MC = 1.266015  E_grid = 1.267809  alpha = 0.2716  [hbar*omega]
+Epoch  2151/3000  E_MC = 1.267379  E_grid = 1.268106  alpha = 0.2716  [hbar*omega]
+Epoch  2176/3000  E_MC = 1.268615  E_grid = 1.268296  alpha = 0.2715  [hbar*omega]
+Epoch  2201/3000  E_MC = 1.268757  E_grid = 1.268301  alpha = 0.2716  [hbar*omega]
+Epoch  2226/3000  E_MC = 1.268623  E_grid = 1.268183  alpha = 0.2717  [hbar*omega]
+Epoch  2251/3000  E_MC = 1.266319  E_grid = 1.267729  alpha = 0.2717  [hbar*omega]
+Epoch  2276/3000  E_MC = 1.267513  E_grid = 1.267820  alpha = 0.2718  [hbar*omega]
+Epoch  2301/3000  E_MC = 1.268505  E_grid = 1.267510  alpha = 0.2717  [hbar*omega]
+Epoch  2326/3000  E_MC = 1.272230  E_grid = 1.268754  alpha = 0.2718  [hbar*omega]
+Epoch  2351/3000  E_MC = 1.269447  E_grid = 1.269578  alpha = 0.2717  [hbar*omega]
+Epoch  2376/3000  E_MC = 1.268265  E_grid = 1.268184  alpha = 0.2718  [hbar*omega]
+Epoch  2401/3000  E_MC = 1.267132  E_grid = 1.267707  alpha = 0.2718  [hbar*omega]
+Epoch  2426/3000  E_MC = 1.267880  E_grid = 1.268665  alpha = 0.2718  [hbar*omega]
+Epoch  2451/3000  E_MC = 1.265535  E_grid = 1.268373  alpha = 0.2719  [hbar*omega]
+Epoch  2476/3000  E_MC = 1.268468  E_grid = 1.268047  alpha = 0.2719  [hbar*omega]
+Epoch  2501/3000  E_MC = 1.267446  E_grid = 1.268049  alpha = 0.2720  [hbar*omega]
+Epoch  2526/3000  E_MC = 1.269469  E_grid = 1.268919  alpha = 0.2720  [hbar*omega]
+Epoch  2551/3000  E_MC = 1.265862  E_grid = 1.267883  alpha = 0.2721  [hbar*omega]
+Epoch  2576/3000  E_MC = 1.264164  E_grid = 1.267735  alpha = 0.2721  [hbar*omega]
+Epoch  2601/3000  E_MC = 1.268905  E_grid = 1.268961  alpha = 0.2721  [hbar*omega]
+Epoch  2626/3000  E_MC = 1.268488  E_grid = 1.268224  alpha = 0.2721  [hbar*omega]
+Epoch  2651/3000  E_MC = 1.272006  E_grid = 1.267500  alpha = 0.2721  [hbar*omega]
+Epoch  2676/3000  E_MC = 1.265692  E_grid = 1.267674  alpha = 0.2721  [hbar*omega]
+Epoch  2701/3000  E_MC = 1.271585  E_grid = 1.268811  alpha = 0.2722  [hbar*omega]
+Stopping at epoch 2701: grid energy has not improved for 400 epochs.
+
+Training time: 58.7 s over 2701 epochs
+
+================ Results (dimensionless, hbar*omega units) ================
+Network energy            E_NN  = 1.268811
+Finite-difference energy  E0_FD = 1.267077   (first excited E1_FD = 1.456640)
+Relative energy error           = 0.137 %
+Overlap |<psi_NN|psi_FD>|        = 0.99875
+Learned envelope width alpha    = 0.2722
+Probability in left well x<0:  NN = 0.8613   FD = 0.8262
+Energy gap E1 - E0 (FD)        = 0.189563
+
+---------------- Same results in SI units ----------------
+x0 = sqrt(hbar/(m omega)) = 3.4025e-10 m,  hbar*omega = 1.0546e-19 J
+E_NN  = 1.3381e-19 J,  E0_FD = 1.3362e-19 J
+
+Figures saved in C:\Users\SVI\PINN_ASDD
+Log saved in C:\Users\SVI\PINN_ASDD\asymmetric_double_well_log.txt
